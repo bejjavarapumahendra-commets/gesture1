@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+.camera-container {
+    position: relative;
+    display: inline-block;
+}
+
+video {
+    width: 640px;
+    height: 480px;
+    border-radius: 10px;
+}
+
+canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
